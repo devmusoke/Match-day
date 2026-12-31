@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
-const url = 'https://YOUR-PROJECT.supabase.co';
-const key = 'YOUR-PUBLISHABLE-KEY'; // never the secret key
+const url = 'https://tepzybhcvnydwetxupic.supabase.co';
+const key = 'sb_publishable_SSQ6uC3CcalldXNRja4_oQ_mu7xZWXf'; // never the secret key
 
 void main() => runApp(MaterialApp(
       title: 'Matchday',
